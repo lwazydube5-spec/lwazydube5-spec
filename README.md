@@ -16,6 +16,21 @@ REST API with automated tests and a CI/CD pipeline.
 
 ## 🚀 Featured Projects
 
+### 🤖 Fraud Detection LLM Investigation System
+An end-to-end AI system combining machine learning, explainability, and generative AI into a live fraud investigation tool. Submit a claim and receive a complete investigation brief — red flags, questions to ask the claimant, documents to request, and a recommended action.
+
+**Stack:** Python · Random Forest · SHAP · Amazon Bedrock · Claude Haiku 4.5 · FastAPI · Docker · Render · GitHub Pages
+
+- Augmented prompt combining 13 claim fields + model score + SHAP reasons sent to Claude Haiku 4.5 via Amazon Bedrock
+- Structured investigation brief returned in plain English — summary, red flags, 5 investigation questions, verification checklist, recommended action
+- Live REST API deployed to Render with a single-page frontend hosted on GitHub Pages
+- Estimated 15 to 20 minutes saved per flagged claim — thousands of investigator hours saved per batch
+- Built on top of the fraud detection model below — extends ML scoring into actionable AI guidance
+
+🔗 **[Live Demo →](https://lwazydube5-spec.github.io/fraud-investigation-ui)** &nbsp;|&nbsp; **[View Repository →](https://github.com/lwazydube5-spec/fraud-detection-llm)**
+
+---
+
 ### 🔍 Insurance Fraud Detection
 End-to-end fraud scoring system for 15,420 insurance claims in real time.
 
