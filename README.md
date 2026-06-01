@@ -65,7 +65,7 @@ End-to-end loan approval system predicting application outcomes in real time.
 
 ### 🤖 AI High School Math Tutor
 An AI agent that tutors Grade 10–12 South African students in CAPS mathematics.
-Built at the **AWS Agentic AI Demo Day** using the Strands Agents SDK, Amazon Nova Pro via Bedrock, and deployed on Bedrock AgentCore Runtime.
+Built using the Strands Agents SDK, Amazon Nova Pro via Bedrock, and deployed on Bedrock AgentCore Runtime.
 - 6 custom tools: quadratic solver, trig calculator, statistics engine, answer checker, calculator, past papers finder
 - Containerised with Docker, pushed to ECR, deployed on AgentCore Runtime
 
