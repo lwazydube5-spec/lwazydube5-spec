@@ -69,6 +69,8 @@ Built using the Strands Agents SDK, Amazon Nova Pro via Bedrock, and deployed on
 - 6 custom tools: quadratic solver, trig calculator, statistics engine, answer checker, calculator, past papers finder
 - Containerised with Docker, pushed to ECR, deployed on AgentCore Runtime
 
+[View Repository →](https://github.com/lwazydube5-spec/AI-Math-Tutor)
+
 **Stack:** Python · Strands Agents SDK · Amazon Nova Pro · Amazon Bedrock · Bedrock AgentCore Runtime · Docker · Amazon ECR · AWS IAM
 
 ---
